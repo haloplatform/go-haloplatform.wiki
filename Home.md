@@ -19,7 +19,7 @@ Our general Halo Platform FAQ is hosted [at our wiki](https://wiki.haloplatform.
 
 *Running Nodes*
 
-- [Simply Running A Node](guides/running-a-node.md)
+- [Simply Running A Node](Running-A-Node)
 - [Starting A Masternode](Starting-A-Masternode)
 
 
