@@ -21,14 +21,10 @@ Our general Halo Platform FAQ is hosted [at our wiki](https://wiki.haloplatform.
 
 - [Simply Running A Node](guides/running-a-node.md)
 - [Starting A Masternode](Starting-A-Masternode)
-- [Running a light node on testnet](guides/run-light-node-testnet.md)
-- [Running a Masternodes on AWS](guides/masternodes-on-aws.md)
-- [Running a Full Node as Light Node Server](guides/full-lightserver.md)
-- [Start a private network for local development](guides/start-private-network.md)
 
 
 ## Closing Remarks
 
 Docs maintained by [shadowcodex](https://github.com/shadowcodex)
 
-[Licenses, Acknowledgements, and References](acknowledges.md)
+[Licenses, Acknowledgements, and References](acknowledges)
