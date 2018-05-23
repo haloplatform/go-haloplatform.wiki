@@ -13,7 +13,7 @@ Our general Halo Platform FAQ is hosted [at our wiki](https://wiki.haloplatform.
 
 - [What is Glo & Halo Platform?](What-Is-Halo-Platform%3F)
 - [Quick Commands](Quick-Commands)
-- [Compile Glo from Source](guides/compile-glo-from-source.md)
+- [Compile Glo from Source](Compiling-Glo)
 - [Feather Client Integration](guides/feather-client-integration.md)
 
 
