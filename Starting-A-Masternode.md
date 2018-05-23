@@ -12,7 +12,7 @@ MASTERNODE OPTIONS:
   
 
 EXAMPLE:
-$ geth <Other options> -mn 0x0b3c531083f5a667cb41e3f9024f362d31281f48 --reward 0x820fa8daa1afaddb20e56c310fd440ebd602532d  --pingkey test.key
+$ glo <Other options> -mn 0x0b3c531083f5a667cb41e3f9024f362d31281f48 --reward 0x820fa8daa1afaddb20e56c310fd440ebd602532d  --pingkey test.key
 ```
 
 ## MN Address
@@ -37,7 +37,7 @@ Before you go to setup your contract you need to have a VPS or server hosted wit
 2. Provision a new Self Hosted Private Contract.
 3. On the final screen provide the IP you will be using to host your Masternode.
 4. After creating the contract you will be given your pingKey and contract address. Save both of these.
-5. Download the latest version of the geth/glo binary from our website and put it on your server.
+5. Download the latest version of the glo binary from our website and put it on your server.
 6. Start the binary with the correct CLI Commands as shown above.
 7. Make sure your ping updates on the Masternode Detail Screen in the Masternode DAPP.
 
