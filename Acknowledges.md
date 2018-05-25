@@ -1,6 +1,6 @@
 # Licenses, Acknowledgements, and References
 
-Glo is a fork of quorum, which in turn is a fork of Etherium.
+Glo is a fork of quorum, which in turn is a fork of Ethereum.
 
 ### License
 
