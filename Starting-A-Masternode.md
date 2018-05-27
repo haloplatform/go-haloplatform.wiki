@@ -1,5 +1,3 @@
-# Starting A Masternode
-
 This guide will go over how to start a masternode using the command line binary.
 
 ## CLI Commands Needed
