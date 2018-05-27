@@ -15,6 +15,7 @@ Our general Halo Platform FAQ is hosted [at our wiki](https://wiki.haloplatform.
 - [Quick Commands](Quick-Commands)
 - [Compile Glo from Source](Compiling-Glo)
 - [Feather Client Integration](Feather-Integration)
+- [Installing Via Command Line](Installing-Via-Command-Line)
 
 
 *Running Nodes*
