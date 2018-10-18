@@ -3,13 +3,13 @@
 Linux:
 
 ```
-curl -s https://binaries.haloplatform.tech/linuxInstall.sh | bash -s --
+curl -s https://binaries.haloplatform.tech/linuxInstall.sh | sudo bash -s --
 ```
 
 Mac:
 
 ```
-curl -s https://binaries.haloplatform.tech/macInstall.sh | bash -s --
+curl -s https://binaries.haloplatform.tech/macInstall.sh | sudo bash -s --
 ```
 
 Windows:
